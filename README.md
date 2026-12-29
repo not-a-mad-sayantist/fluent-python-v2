@@ -13,14 +13,19 @@ model, with chapter notes and small experiments around special methods
 └── part-1-python-data-model/
     └── chapter-1-data-model-dunder-methods/
         ├── notes.md
-        ├── exp.py
-        └── card-deck.py
+        ├── card-deck.py
+        ├── debug-new-dunder-method.py
+        └── vector2d.py
 ```
 
 - [`notes.md`](part-1-python-data-model/chapter-1-data-model-dunder-methods/notes.md)
   summarizes the data model, protocols, and common special methods.
-- `exp.py` contains a small experiment with object creation and initialization.
-- `card-deck.py` is a workspace for the chapter's card-deck example.
+- [`card-deck.py`](part-1-python-data-model/chapter-1-data-model-dunder-methods/card-deck.py)
+  demonstrates a French deck using `__len__` and `__getitem__`.
+- [`debug-new-dunder-method.py`](part-1-python-data-model/chapter-1-data-model-dunder-methods/debug-new-dunder-method.py)
+  traces the order of `__new__` and `__init__`.
+- [`vector2d.py`](part-1-python-data-model/chapter-1-data-model-dunder-methods/vector2d.py)
+  demonstrates representations, truthiness, arithmetic, and `abs()` on a vector.
 
 ## Requirements
 
@@ -41,10 +46,11 @@ Run the starter script:
 uv run python main.py
 ```
 
-Run a chapter experiment directly:
+Run a chapter example directly:
 
 ```bash
-uv run python part-1-python-data-model/chapter-1-data-model-dunder-methods/exp.py
+uv run python part-1-python-data-model/chapter-1-data-model-dunder-methods/card-deck.py
 ```
 
+You can run the other examples the same way by substituting their filenames.
 The notes are Markdown and can be read directly in this repository.
